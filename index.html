@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terkukuskukus</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style/navbar.css">
+    <link rel="stylesheet" href="style/hero.css">
+    <link rel="stylesheet" href="style/section.css">
+    <link rel="stylesheet" href="style/produk.css">
+    <link rel="stylesheet" href="style/kontak.css">
+
+    <!-- JS -->
+    <script defer src="js/foodWeb.js"></script>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="nav-hero">
+    <div class="navbar">
+
+        <!-- LEFT -->
+        <div class="nav-left">
+            <div class="logo">
+                <img src="image/logo.jpg" alt="Logo">
+                <h1 class="judul">Terkukuskukus</h1>
+            </div>
+        </div>
+
+        <!-- CENTER MENU -->
+        <ul class="nav-center">
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#tentangKami">Tentang Kami</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+
+            <!-- BUTTON (mobile) -->
+            <li class="menu-button">
+                <button class="cart-btn">
+                    <!-- pakai svg yang sama -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1
+            0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14h9.45c.75
+            0 1.41-.41 1.75-1.03l3.72-6.88A1
+            1 0 0 0 21.2 5H5.21l-.94-2H1v2h2l3.6
+            7.59-1.35 2.45c-.18.32-.25.68-.25
+            1.03A2.5 2.5 0 0 0 7.16 14z"/>
+                    </svg>
+                </button>
+            </li>
+
+        </ul>
+
+        <!-- RIGHT BUTTON (DESKTOP) -->
+        <div class="nav-right">
+            <button class="cart-btn">
+                <!-- PAKAI SVG BARU DI SINI -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1
+          0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14h9.45c.75
+          0 1.41-.41 1.75-1.03l3.72-6.88A1
+          1 0 0 0 21.2 5H5.21l-.94-2H1v2h2l3.6
+          7.59-1.35 2.45c-.18.32-.25.68-.25
+          1.03A2.5 2.5 0 0 0 7.16 14z"/>
+                </svg>
+                <div class="cart-count" id="cartCount">0</div>
+            </button>
+        </div>
+
+
+        <!-- HAMBURGER -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </div>
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+<header class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+
+        <!-- MAIN TITLE -->
+        <h1 class="hero-title">
+            TERKUKUSKUKUS<br>
+            <P class="deskripsiTipis">Pilih TERKUKUSKUKUS dan berikan tubuh Anda yang terbaik. Jangan tunda lagi investasi kesehatan, segera Pesan Sekarang!</P>
+        </h1>
+
+        <!-- BUTTONS -->
+        <div class="hero-actions">
+            <a href="#produk" class="btn btn-explore">Pesan Sekarang</a>
+        </div>
+
+    </div>
+</header>
+<section>
+    <div class="section-body" id="tentangKami">
+        <h1>Tentang Kami</h1>
+        <div class="content-tentangkami">
+            <div class="text-kolom-kiri">
+                <p>
+                    <span class="judul-tentangkami">Mau sehat tanpa ribet?</span>
+
+                    Terkukuskukus hadir jadi solusi makan sehat yang praktis, enak, dan bergizi. Semua menu dimasak dengan metode kukus—tanpa minyak, tanpa ribet, tetap lezat dan aman dikonsumsi setiap hari.
+                    <br><br>
+                    Dengan kukusan hangat yang fresh setiap pagi & malam, Terkukuskukus cocok buat kamu yang lagi diet, jaga pola makan, atau sekadar pengen hidup lebih sehat tanpa mengorbankan rasa.
+                    <br>
+                    Praktis, sehat, terjangkau.
+                    <br><br>
+                    <strong>Terkukuskukus — Kukusan hangat, hidup lebih ringan.</strong>
+                </p>
+            </div>
+
+            <img src="image/TentangKami.jpg" alt="Ilustrasi Makanan Sehat">
+        </div>
+    </div>
+</section>
+<section>
+    <!-- ================= POPUP DETAIL PRODUK ================= -->
+    <div class="popup-overlay" id="popup">
+
+        <div class="popup-box">
+
+            <span id="popupClose" class="popup-close-btn">&times;</span>
+
+            <img id="popupImage" class="popup-image" src="" alt="">
+            <h2 id="popupTitle"></h2>
+            <p id="popupDesc"></p>
+            <div class="popup-price" id="popupPrice"></div>
+            <!-- GAMBAR QRIS TAMBAHAN -->
+            <button class="popup-order-btn">PESAN VIA WHATSAPP</button>
+            <button class="popup-addcart-btn">TAMBAH KE KERANJANG</button>
+
+
+
+        </div>
+
+
+    </div>
+
+    <div id="cartSidebar" class="cart-sidebar">
+
+   <span id="cartClose" class="cart-close-btn">
+    &leftarrow; </span>
+
+        <h2>Keranjang Anda</h2>
+
+        <div id="cartItems"></div>
+        <div id="cartTotal"></div>
+
+        <!-- BARCODE / QRIS -->
+        <div id="qrisBox" style="display: none;">
+            <img src="image/qris.jpg" alt="QRIS" />
+        </div>
+
+
+        <button class="btn btn-whatsapp" id="orderNow">Pesan Semua via WhatsApp</button>
+    </div>
+    <div id="cartOverlay" class="cart-overlay"></div>
+
+    <div class="produk" id="produk">
+        <h1>Produk</h1>
+
+        <!-- GRID DIMULAI -->
+        <div class="product-grid">
+
+
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/jagung.jpg" alt="Jagung" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Jagung</h3>
+                    <p class="card-description">
+                        Jagung manis kukus yang fresh setiap hari. Tinggi serat, rendah lemak, dan cocok sebagai camilan sehat tanpa minyak.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/ubi ungu.jpg" alt="UbiUngu" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Ubi Ungu</h3>
+                    <p class="card-description">
+                        Ubi ungu organik dikukus sempurna. Kaya serat, vitamin, dan antioksidan. Bebas minyak dan gula tambahan.
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/ubikuning.jpg" alt="ubikuning" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Ubi Kuning</h3>
+                    <p class="card-description">
+                        Ubi kuning kukus lembut dengan aroma khas. Sumber energi sehat dan bebas gula tambahan.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/kacang.jpg" alt="Kacang" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Kacang</h3>
+                    <p class="card-description">
+                        Kacang kukus hangat dengan rasa gurih alami. Tinggi protein nabati dan cocok sebagai camilan sehat.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/edamame.jpg" alt="Edamame" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Edamame</h3>
+                    <p class="card-description">
+                        Edamame kukus segar, kaya protein dan nutrisi. Ideal untuk camilan sehat rendah kalori.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/singkongg.jpg" alt="Singkong" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Singkong</h3>
+                    <p class="card-description">
+                        Singkong kukus empuk dengan rasa alami. Mengenyangkan, sehat, dan tanpa minyak.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/talas.png" alt="Talas" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Talas</h3>
+                    <p class="card-description">
+                        Talas kukus lembut dengan tekstur creamy alami. Cocok sebagai pengganti karbo sehat.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/labukuning.png" alt="Labu" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Labu</h3>
+                    <p class="card-description">
+                        Labu kuning kukus yang manis dan lembut. Kaya vitamin A dan serat untuk tubuh lebih sehat.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/telur.jpg" alt="Telur" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Telur</h3>
+                    <p class="card-description">
+                        Telur kukus matang sempurna, tinggi protein, tanpa minyak, dan cocok untuk sarapan sehat.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 3.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="image/pisang.jpg" alt="Pisang" class="card-image">
+                </div>
+
+                <div class="card-content">
+                    <h3 class="card-title">Pisang</h3>
+                    <p class="card-description">
+                        Pisang kukus manis alami, lembut, dan sehat. Cocok untuk camilan atau pendamping sarapan.
+
+                    </p>
+                    <div class="card-price-container">
+                        <span class="card-price">Rp 2.000</span>
+                    </div>
+                    <button class="btn card-btn-pesan">Pesan Sekarang</button>
+                </div>
+            </div>
+
+        </div>
+        <!-- GRID SELESAI -->
+
+    </div>
+</section>
+<section>
+    <div class="kontak-body" id="kontak">
+        <h1>Kontak</h1>
+
+        <div class="kontak-container">
+
+            <!-- KIRI: INFO -->
+            <div class="kontak-info">
+                <h2>Hubungi Kami</h2>
+                <p>Kami siap melayani pesanan kukusan sehat Anda setiap hari.</p>
+
+                <div class="kontak-item">
+                    <h3>📍 Alamat</h3>
+                    <p>Kp. Pagedangan Ds. Cicalengka RT 002/002 Kec.Pagedangan Kab. Tangerang Banten
+                    </p>
+                </div>
+
+                <div class="kontak-item">
+                    <h3>📞 Telepon</h3>
+                    <p>+62 897-9775-903</p>
+                </div>
+
+                <div class="kontak-item">
+                    <h3>💬 WhatsApp</h3>
+                    <p>+62 897-9775-903</p>
+                </div>
+
+                <div class="kontak-item">
+                    <h3>📧 Email</h3>
+                    <p>terkukuskukus@gmail.com</p>
+                </div>
+            </div>
+
+            <!-- KANAN: FORM -->
+            <form class="kontak-form">
+                <h2>Kirim Pesan</h2>
+
+                <input type="text" placeholder="Nama Anda" required>
+                <input type="email" placeholder="Email Anda" required>
+                <textarea placeholder="Pesan Anda..." required></textarea>
+
+                <button type="submit" class="btn-kontak">Kirim</button>
+            </form>
+
+        </div>
+    </div>
+
+</section>
+</body>
+</html>

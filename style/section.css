@@ -1,0 +1,65 @@
+/* --- Modifikasi CSS yang Anda Berikan --- */
+
+.section-body {
+    background-color: #D6B89A;
+    padding: 70px 40px;
+}
+
+.section-body h1 {
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #333; /* Menggelapkan warna teks untuk kontras */
+    margin-bottom: 35px; /* Menambah jarak dari judul ke konten */
+}
+
+.section-body p {
+    font-size: 16px; /* Naikkan sedikit ukuran font body */
+    font-weight: 500; /* Sedikit lebih ringan agar tidak terlalu berat */
+    margin-top: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #444; /* Warna abu-abu gelap */
+    line-height: 1.8; /* Meningkatkan jarak antar baris */
+    text-align: left; /* Teks paragraf lebih baik rata kiri, bukan justify, pada kolom sempit */
+}
+
+.content-tentangkami {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* kiri kanan */
+    gap: 50px; /* Menambah jarak antar kolom */
+    align-items: center;
+}
+
+.content-tentangkami img {
+    width: 90%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+.text-kolom-kiri p{
+    text-align: justify;
+}
+.judul-tentangkami {
+    font-size: 40px; /* Dibuat JAUH LEBIH BESAR dari 25px */
+    font-weight: 800;
+    color: #1E2328; /* Warna gelap yang kuat (mirip warna navbar Terkukuskukus) */
+    display: block;
+    margin-bottom: 15px; /* Menambah jarak ke paragraf di bawahnya */
+    font-family: 'Inter', sans-serif;
+    line-height: 1.1; /* Agar barisnya rapat */
+}
+
+/* ==== RESPONSIVE (HP) ==== */
+@media (max-width: 850px) {
+    .content-tentangkami {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .content-tentangkami img {
+        margin-top: 20px;
+    }
+
+    .judul-tentangkami {
+        font-size: 30px; /* Ukuran font judul dikecilkan untuk HP */
+    }
+}
